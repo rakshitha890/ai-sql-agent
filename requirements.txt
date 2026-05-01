@@ -1,0 +1,9 @@
+streamlit
+pandas
+sqlalchemy
+matplotlib
+plotly
+langchain
+langchain-community
+langchain-groq
+groq
